@@ -1,0 +1,7 @@
+interface:
+  display_name: "飞渡 DTS"
+  short_description: "飞渡 DTS 数字孪生 SDK 开发参考"
+  default_prompt: "Use $feidu-dts to implement or debug a Feidu DTS DigitalTwin API feature."
+
+policy:
+  allow_implicit_invocation: true
